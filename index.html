@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi Portafolio Web</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <nav class="navbar">
+
+            <h1 class="logo">MiPortafolio</h1>
+
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+
+            <button id="modoBtn">🌙</button>
+
+        </nav>
+    </header>
+
+
+    <!-- INICIO -->
+    <section id="inicio" class="hero">
+
+        <div class="hero-content">
+
+            <p class="saludo">Hola, soy</p>
+
+            <h2>JHIMY</h2>
+
+            <h3>Desarrollador Web</h3>
+
+            <p>
+                Bienvenido a mi portafolio personal.
+                Aquí puedes conocer mis habilidades,
+                proyectos y formas de contacto.
+            </p>
+
+            <a href="#proyectos" class="btn">
+                Ver mis proyectos
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- SOBRE MI -->
+    <section id="sobre-mi" class="seccion">
+
+        <h2>Sobre mí</h2>
+
+        <div class="sobre-contenido">
+
+            <div>
+                <h3>¿Quién soy?</h3>
+
+                <p>
+                    Soy estudiante interesado en el desarrollo
+                    de aplicaciones y sitios web.
+                </p>
+
+                <p>
+                    Me gusta aprender nuevas tecnologías,
+                    crear proyectos y mejorar mis conocimientos
+                    de programación.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- HABILIDADES -->
+    <section id="habilidades" class="seccion habilidades">
+
+        <h2>Mis habilidades</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>HTML</h3>
+                <p>
+                    Creación de estructuras y contenido
+                    para sitios web.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>CSS</h3>
+                <p>
+                    Diseño, estilos, colores y
+                    adaptación responsive.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>JavaScript</h3>
+                <p>
+                    Desarrollo de interacciones y
+                    funcionalidades dinámicas.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Git & GitHub</h3>
+                <p>
+                    Control de versiones y
+                    colaboración en proyectos.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="seccion">
+
+        <h2>Mis proyectos</h2>
+
+        <div class="cards">
+
+            <div class="card proyecto">
+                <h3>Proyecto 1</h3>
+
+                <p>
+                    Sitio web desarrollado utilizando
+                    HTML y CSS.
+                </p>
+
+                <button onclick="mostrarProyecto('Proyecto 1')">
+                    Ver proyecto
+                </button>
+            </div>
+
+
+            <div class="card proyecto">
+
+                <h3>Proyecto 2</h3>
+
+                <p>
+                    Aplicación web desarrollada utilizando
+                    JavaScript.
+                </p>
+
+                <button onclick="mostrarProyecto('Proyecto 2')">
+                    Ver proyecto
+                </button>
+
+            </div>
+
+
+            <div class="card proyecto">
+
+                <h3>Proyecto 3</h3>
+
+                <p>
+                    Proyecto académico desarrollado
+                    durante mis estudios.
+                </p>
+
+                <button onclick="mostrarProyecto('Proyecto 3')">
+                    Ver proyecto
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="seccion contacto">
+
+        <h2>Contacto</h2>
+
+        <p>
+            ¿Quieres comunicarte conmigo?
+        </p>
+
+        <form id="contactForm">
+
+            <input
+                type="text"
+                id="nombre"
+                placeholder="Tu nombre"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Tu correo"
+                required
+            >
+
+            <textarea
+                id="mensaje"
+                placeholder="Escribe tu mensaje"
+                required
+            ></textarea>
+
+            <button type="submit">
+                Enviar mensaje
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- PIE DE PAGINA -->
+    <footer>
+
+        <p>
+            © 2026 Mi Portafolio Web
+        </p>
+
+        <p>
+            Desarrollado con HTML, CSS y JavaScript
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
